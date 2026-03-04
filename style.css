@@ -1,0 +1,42 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.main{
+    padding: 20px;
+    height: 400px;
+    width: 400px;
+    background-color: green;
+}
+.main .reset{
+    height: 40px;
+    width: 60px;
+    border-radius: 5px;
+    border: none;
+}
+.main .input1{
+    height: 40px;
+    width: 300px;
+    border-radius: 5px;
+    border: none;
+}
+.main .input2{
+    height: 40px;
+    width: 393px;
+    font-size: 20px;
+    border-radius: 5px;
+    border: none;
+    margin-top: 5px;
+}
+.main .submit{
+    height: 50px;
+    width: 400px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: none;
+    background-color: orange;
+    color: white;
+    font-size: 25px;
+}
